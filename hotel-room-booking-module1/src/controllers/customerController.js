@@ -1,5 +1,5 @@
 
-const Customer = require("../models/Customer");
+const Customer = require("../models/customer.js");
 
 // 1. Register a new customer
 exports.createCustomer = async (req, res) => {
